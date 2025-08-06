@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ironclad Services | What We Offer</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css">
+</head>
+
+<body class="bg-gray-100 text-gray-900">
+  <header class="bg-black text-white py-6 shadow">
+    <div class="container mx-auto text-center">
+      <h1 class="text-4xl font-bold tracking-wide">Ironclad Services</h1>
+      <p class="text-xl mt-2">Honest. Skilled. Reliable.</p>
+    </div>
+  </header>
+
+  <main class="container mx-auto px-4 py-10">
+    <section class="mb-10">
+      <h2 class="text-3xl font-semibold mb-4 border-b-2 border-gray-400 inline-block">What We Offer</h2>
+      <p class="text-lg leading-relaxed">Ironclad Services is your go-to for professional, trustworthy handyman and auto services in the Boise and Cascade area. Here's what we specialize in:</p>
+    </section>
+
+    <section class="grid md:grid-cols-2 gap-8">
+      <div class="bg-white p-6 rounded-xl shadow-md">
+        <h3 class="text-2xl font-bold mb-3">🏠 Handyman Services</h3>
+        <ul class="list-disc list-inside text-lg space-y-2">
+          <li>TV Mounting & Installation</li>
+          <li>Drywall, Sheetrock, and Mudding</li>
+          <li>Interior & Exterior Door Repair</li>
+          <li>Painting & Spackling</li>
+          <li>Basic Carpentry & Framing</li>
+          <li>Carpet Cleaning</li>
+        </ul>
+      </div>
+
+      <div class="bg-white p-6 rounded-xl shadow-md">
+        <h3 class="text-2xl font-bold mb-3">🚗 On-Site Auto Services</h3>
+        <ul class="list-disc list-inside text-lg space-y-2">
+          <li>Oil Changes (On-Site)</li>
+          <li>Fluid Checks & Changes</li>
+          <li>Auto Diagnostics</li>
+          <li>Tire & Brake Services</li>
+          <li>Battery Testing & Replacement</li>
+          <li>Work on 4-wheelers, motorcycles, & heavy equipment</li>
+        </ul>
+      </div>
+
+      <div class="bg-white p-6 rounded-xl shadow-md">
+        <h3 class="text-2xl font-bold mb-3">⚒️ Welding & Metalwork</h3>
+        <ul class="list-disc list-inside text-lg space-y-2">
+          <li>Custom welding (shop setup ready)</li>
+          <li>Repair and fabrication</li>
+          <li>Future expansion into mobile welding</li>
+        </ul>
+      </div>
+
+      <div class="bg-white p-6 rounded-xl shadow-md">
+        <h3 class="text-2xl font-bold mb-3">📍 Areas We Serve</h3>
+        <ul class="list-disc list-inside text-lg space-y-2">
+          <li>Boise, ID</li>
+          <li>Cascade, ID</li>
+          <li>McCall, Eagle, Meridian, and surrounding areas</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="mt-12 text-center">
+      <h3 class="text-2xl font-semibold">Need Reliable Help Today?</h3>
+      <p class="text-lg my-4">Call or text Caleb at <strong>(208) 671-7919</strong><br>Email: <a href="mailto:c.lee.designs91@gmail.com" class="text-blue-600 underline">c.lee.designs91@gmail.com</a></p>
+      <p class="text-md">We’ll give you a quote, show up on time, and get the job done right — Ironclad Guaranteed.</p>
+    </section>
+  </main>
+
+  <footer class="bg-black text-white py-6 mt-10">
+    <div class="container mx-auto text-center">
+      <p>&copy; 2025 Ironclad Services. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+
+</html>
